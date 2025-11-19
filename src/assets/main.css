@@ -1,0 +1,43 @@
+html, body {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0; 
+  overflow: auto;
+  font-family: Public Sans,
+    sans-serif,
+    -apple-system,
+    blinkmacsystemfont,
+    Segoe UI,roboto,
+    Helvetica Neue,
+    arial,
+    Apple Color Emoji,
+    Segoe UI Emoji,
+    Segoe UI Symbol;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+#app {
+  min-height: 100vh;
+  display: flex;
+  /*justify-content: center;*/
+  /*align-items: center;*/
+  width: 100%;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.v-text-field_rounded-0 .v-field {
+  border-radius: 0 !important;
+}
+
+:root {
+  --default-primary-color: #0053b3;
+}

@@ -1,0 +1,16 @@
+{
+    "items": [
+        {
+            "displayName": "User",
+            "icon": "mdi-account",
+            "name": "user",
+            "title": "Usuario"
+        },
+        {
+            "displayName": "About",
+            "icon": "mdi-information",
+            "name": "about",
+            "title": "Acerca de"
+        }
+    ]    
+}
